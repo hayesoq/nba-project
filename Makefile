@@ -11,4 +11,5 @@ app:
 	streamlit run app/streamlit_app.py
 
 clean:
-	rm -rf data/processed models
+	rm -rf data/processed/*
+	rm -rf models/*
